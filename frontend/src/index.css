@@ -1,0 +1,7 @@
+body { font-family: sans-serif; background: #f4f4f4; color: #222; margin: 0; }
+main { max-width: 700px; margin: auto; padding: 16px; }
+form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+input, select, button { padding: 8px; }
+article { background: white; border-radius: 8px; padding: 12px; margin-top: 12px; }
+article button { margin-right: 8px; }
+.error { color: #c00; width: 100%; }
